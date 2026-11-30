@@ -15,19 +15,19 @@
 
 | Integrante | Parte desenvolvida | O que fez |
 | --- | --- | --- |
-| Henrique Langa | Ex.: Padroes de projeto e boas práticas | Uso das Regras Obrigatorias do projeto |
-| Jhon Wesley | Ex.: interface | Interface web para a manipulação dos dados |
-| Vitor Sena | Ex.: Dados - Parte inicial & Testes Unitários| Aplicação do JPA e MySQL no projeto & Teste com Junit5 e Mockito para saber se existe alguma falha de classes|
+| Henrique Langa | Padroes de projeto e boas práticas | Uso das Regras Obrigatorias do projeto |
+| Jhon Wesley |  Interface | Interface web para a manipulação dos dados |
+| Vitor Sena |  Dados - Parte inicial & Testes Unitários| Aplicação do JPA e MySQL no projeto & Teste com Junit5 e Mockito para saber se existe alguma falha de classes|
 
 
 ## Temas do bimestre
 
 | Tema | Como foi aplicado | Onde está no código |
 | --- | --- | --- |
-| Classes de manipulação de dados de BD | Ex.: entidade `Cliente` e `ClienteRepository` com Spring Data JPA | `src/main/java/.../Cliente.java`, `ClienteRepository.java` |
-| Interface web | Explique como a página, o controller e o serviço (ou repositório) se ligam | `src/main/java/.../ClienteController.java` e `src/main/resources/templates/clientes.html` |
-| Padrões de projeto e boas práticas | Qual padrão foi applied, por quê, e o que melhorou no código | Classe(s) e pacote(s) onde o padrão aparece |
-| Teste unitário | O que foi testado e com que ferramenta (JUnit) | `src/test/java/...` |
+| Classes de manipulação de dados de BD | Mapeamento da entidade `Cliente` e persistência via Spring Data JPA | `src/main/java/.../Cliente.java` e `ClienteRepository.java` |
+| Interface web | Controller recebe requisições, consulta o repositório e exibe a página | `src/main/java/.../ClienteController.java` e `src/main/resources/templates/clientes.html` |
+| Padrões de projeto e boas práticas | Padrões MVC e Repository para desacoplar regras, dados e tela | `ClienteController.java` e `ClienteRepository.java` |
+| Teste unitário | Validação das classes e métodos com JUnit 5 e Mockito | `src/test/java/com/example/aula/` |
 
 ## Tecnologias Utilizadas
 
